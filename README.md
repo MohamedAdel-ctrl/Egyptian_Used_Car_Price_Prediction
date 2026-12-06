@@ -10,8 +10,7 @@ The goal is to build and compare different regression models and determine which
 ## 👨‍💻 Author
 
 - Mohamed Adel Salah Mohamed
-- Yousef Mohamed Mahmoud Roshdy
-- Rawan Ihab Abd-Elrahman Elsayed
+- Mohamed Tarek Mohamed
 
 ## 📊 Dataset
 
